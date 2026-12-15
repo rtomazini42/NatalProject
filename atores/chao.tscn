@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bl5v5xpet2cku"]
+
+[ext_resource type="Texture2D" uid="uid://bfbd2dg1rkaa0" path="res://assets_sprites/cenario/chao.png" id="1_an4kt"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_an4kt"]
+normal = Vector2(0, -2.1)
+distance = 30.238098
+
+[node name="RigidBody2D" type="StaticBody2D" unique_id=738198306]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=894680014]
+position = Vector2(-1, 371.5)
+shape = SubResource("WorldBoundaryShape2D_an4kt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1473168157]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=841078952]
+repeat_size = Vector2(4800, 0)
+repeat_times = 3
+
+[node name="Chao" type="Sprite2D" parent="Parallax2D" unique_id=843618705]
+texture = ExtResource("1_an4kt")

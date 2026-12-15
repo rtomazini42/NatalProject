@@ -1,0 +1,19 @@
+extends Camera2D
+@export var zoom_padrao := Vector2(1.0, 1.0) #primeira vez que uso
+@export var zoom_out_alvo := Vector2(0.5, 0.5)
+@export var velocidade_zoom := 6.0
+var _alvo_atual := zoom_padrao
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	if Input.is_action_pressed("ui_accept"): # ou sua ação/botão
+		_alvo_atual = zoom_out_alvo
+	else:
+		_alvo_atual = zoom_padrao
+	
+	zoom = zoom.lerp(_alvo_atual, delta * velocidade_zoom)

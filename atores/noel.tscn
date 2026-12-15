@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://w4553ogg12uf"]
+
+[ext_resource type="Texture2D" uid="uid://bndickrrihd0b" path="res://assets_sprites/4.png" id="1_cxjrj"]
+[ext_resource type="Texture2D" uid="uid://cbpae244s570y" path="res://assets_sprites/5.png" id="2_d07lt"]
+[ext_resource type="Texture2D" uid="uid://d33hliiur7844" path="res://assets_sprites/6.png" id="3_iqx2m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2jdcl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cxjrj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_d07lt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_iqx2m")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="Noel" type="Node2D" unique_id=1323045707]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1042132161]
+position = Vector2(2, 0)
+sprite_frames = SubResource("SpriteFrames_2jdcl")

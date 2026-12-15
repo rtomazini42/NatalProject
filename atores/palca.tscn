@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b4uxqcfg1p7lw"]
+
+[ext_resource type="Script" uid="uid://cv14hxonwkgq2" path="res://palca.gd" id="1_q87ev"]
+[ext_resource type="Texture2D" uid="uid://d2m8hjkcmd1yx" path="res://assets_sprites/cenario/placa.png" id="2_2kypk"]
+
+[node name="Palca" type="Node2D" unique_id=513161948]
+script = ExtResource("1_q87ev")
+
+[node name="Label" type="Label" parent="." unique_id=968785688]
+z_index = 1
+offset_left = -83.0
+offset_top = -64.0
+offset_right = 100.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 87
+text = "00m"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=110671784]
+texture = ExtResource("2_2kypk")
