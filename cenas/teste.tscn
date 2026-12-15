@@ -10,14 +10,6 @@
 [node name="Node2D" type="Node2D" unique_id=1729417096]
 script = ExtResource("1_k1tiw")
 
-[node name="Muse" parent="." unique_id=1273344269 instance=ExtResource("2_k1tiw")]
-position = Vector2(667, 899)
-
-[node name="Camera2D" type="Camera2D" parent="Muse" unique_id=1200343716]
-position = Vector2(310, -279)
-limit_bottom = 1200
-script = ExtResource("3_63rjy")
-
 [node name="Noel" parent="." unique_id=1323045707 instance=ExtResource("3_627p2")]
 position = Vector2(202, 682)
 
@@ -30,5 +22,30 @@ repeat_times = 3
 
 [node name="Fundo" type="Sprite2D" parent="Parallax2D" unique_id=1950005638]
 z_index = -3
-position = Vector2(2388, -1578)
+position = Vector2(2421, -1563)
 texture = ExtResource("5_627p2")
+
+[node name="Espera" type="Timer" parent="." unique_id=722287670]
+wait_time = 3.0
+
+[node name="Muse" parent="." unique_id=1273344269 instance=ExtResource("2_k1tiw")]
+position = Vector2(667, 899)
+
+[node name="Camera2D" type="Camera2D" parent="Muse" unique_id=1200343716]
+position = Vector2(310, -171)
+limit_left = -10000208
+limit_right = 9999792
+limit_bottom = 1200
+limit_smoothed = true
+script = ExtResource("3_63rjy")
+zoom_out_alvo = Vector2(0.2, 0.2)
+
+[node name="ProgressBar" type="ProgressBar" parent="Muse/Camera2D" unique_id=237975483]
+offset_left = -252.0
+offset_top = -333.0
+offset_right = 60.0
+offset_bottom = -284.0
+max_value = 1300.0
+step = 1.0
+
+[connection signal="timeout" from="Espera" to="." method="_on_espera_timeout"]

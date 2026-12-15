@@ -5,13 +5,15 @@ extends Camera2D
 var _alvo_atual := zoom_padrao
 
 # Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+'''func _ready() -> void:
+	#position_smoothing_enabled = true
+	#position_smoothing_speed = velocidade_suavizacao
+	pass'''
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_pressed("ui_accept"): # ou sua ação/botão
+	if Input.is_action_pressed("ui_up"): # ou sua ação/botão
 		_alvo_atual = zoom_out_alvo
 	else:
 		_alvo_atual = zoom_padrao
