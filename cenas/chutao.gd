@@ -8,7 +8,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	forca -= 14
+	forca -= 12
 	if forca <= 0:
 		forca = 0
 	$Muse/Camera2D/ProgressBar.set_value_no_signal(forca)
