@@ -1,10 +1,24 @@
 [gd_scene format=3 uid="uid://bl5v5xpet2cku"]
 
 [ext_resource type="Texture2D" uid="uid://bfbd2dg1rkaa0" path="res://assets_sprites/cenario/chao.png" id="1_an4kt"]
+[ext_resource type="Texture2D" uid="uid://b6kmubp6qhiur" path="res://assets_sprites/cenario/boneco_de_neve.png" id="2_38jgf"]
+[ext_resource type="Texture2D" uid="uid://d4fsas32qnuct" path="res://assets_sprites/cenario/pinguim assustador.png" id="3_es548"]
+[ext_resource type="Texture2D" uid="uid://clky85hk27yrc" path="res://assets_sprites/cenario/silueta_pinheiro.png" id="4_y8wn2"]
+[ext_resource type="Texture2D" uid="uid://s8whe1hn1mvc" path="res://assets_sprites/cenario/arvore.png" id="5_33kw8"]
+[ext_resource type="Texture2D" uid="uid://tlmbyjm4sb00" path="res://assets_sprites/cenario/satelite.png" id="6_ibh8g"]
+[ext_resource type="Texture2D" uid="uid://flc33xgryncy" path="res://assets_sprites/cenario/alein.png" id="7_es548"]
+[ext_resource type="Texture2D" uid="uid://cjcuevlnmvpec" path="res://assets_sprites/nuvem.png" id="8_y8wn2"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_an4kt"]
 normal = Vector2(0, -2.1)
 distance = 30.238098
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_y8wn2"]
+radius = 116.0
+height = 398.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_33kw8"]
+radius = 228.2192
 
 [node name="RigidBody2D" type="StaticBody2D" unique_id=738198306]
 
@@ -20,3 +34,174 @@ repeat_times = 3
 
 [node name="Chao" type="Sprite2D" parent="Parallax2D" unique_id=843618705]
 texture = ExtResource("1_an4kt")
+
+[node name="diversos" type="Node2D" parent="Parallax2D" unique_id=194289523]
+z_index = -1
+
+[node name="BonecoDeNeve" type="Sprite2D" parent="Parallax2D/diversos" unique_id=590079871]
+position = Vector2(1537, 77)
+texture = ExtResource("2_38jgf")
+
+[node name="PinguimAssustador" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1059577094]
+position = Vector2(2710, 244)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_es548")
+
+[node name="SiluetaPinheiro" type="Sprite2D" parent="Parallax2D/diversos" unique_id=756224876]
+z_index = -1
+position = Vector2(1975, 89)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro2" type="Sprite2D" parent="Parallax2D/diversos" unique_id=299551611]
+z_index = -1
+position = Vector2(2382, 92)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro3" type="Sprite2D" parent="Parallax2D/diversos" unique_id=621889145]
+z_index = -1
+position = Vector2(4240, 194)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro4" type="Sprite2D" parent="Parallax2D/diversos" unique_id=979413017]
+z_index = -1
+position = Vector2(1265, 95)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro5" type="Sprite2D" parent="Parallax2D/diversos" unique_id=418119893]
+position = Vector2(961, 95)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro6" type="Sprite2D" parent="Parallax2D/diversos" unique_id=2052453526]
+position = Vector2(3866, 92)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro7" type="Sprite2D" parent="Parallax2D/diversos" unique_id=977490625]
+position = Vector2(3630, 85)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro8" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1855606743]
+position = Vector2(3440, 80)
+texture = ExtResource("4_y8wn2")
+
+[node name="Arvore" type="Sprite2D" parent="Parallax2D/diversos" unique_id=2038024653]
+position = Vector2(3388, 70)
+texture = ExtResource("5_33kw8")
+
+[node name="SiluetaPinheiro9" type="Sprite2D" parent="Parallax2D/diversos" unique_id=769937104]
+position = Vector2(4638, 66)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro10" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1154022965]
+position = Vector2(4928, 66)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro11" type="Sprite2D" parent="Parallax2D/diversos" unique_id=261211238]
+position = Vector2(5213, 66)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro12" type="Sprite2D" parent="Parallax2D/diversos" unique_id=495847889]
+position = Vector2(5498, 74)
+texture = ExtResource("4_y8wn2")
+
+[node name="SiluetaPinheiro13" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1756254122]
+position = Vector2(4793, 79)
+texture = ExtResource("4_y8wn2")
+
+[node name="Satelite" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1956197686]
+position = Vector2(3050, -9895)
+texture = ExtResource("6_ibh8g")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parallax2D/diversos/Satelite" unique_id=1388453306]
+freeze = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parallax2D/diversos/Satelite/RigidBody2D" unique_id=1390197577]
+position = Vector2(12, -12)
+rotation = 2.211332
+shape = SubResource("CapsuleShape2D_y8wn2")
+
+[node name="Alein" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1366505732]
+position = Vector2(4844, -10594)
+texture = ExtResource("7_es548")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parallax2D/diversos/Alein" unique_id=464355849]
+freeze = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parallax2D/diversos/Alein/RigidBody2D" unique_id=998659302]
+position = Vector2(-7, -35)
+shape = SubResource("CircleShape2D_33kw8")
+
+[node name="Nuvem" type="Sprite2D" parent="Parallax2D/diversos" unique_id=713817452]
+position = Vector2(149, -6033)
+texture = ExtResource("8_y8wn2")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Parallax2D/diversos/Nuvem" unique_id=1725467565]
+amount = 70
+lifetime = 7.0
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(480, 1)
+gravity = Vector2(0, 280)
+scale_amount_min = 25.0
+scale_amount_max = 35.0
+color = Color(1, 1, 1, 0.61960787)
+
+[node name="Nuvem2" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1693993840]
+position = Vector2(1054, -6138)
+texture = ExtResource("8_y8wn2")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Parallax2D/diversos/Nuvem2" unique_id=200436881]
+amount = 70
+lifetime = 7.0
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(480, 1)
+gravity = Vector2(0, 280)
+scale_amount_min = 25.0
+scale_amount_max = 35.0
+color = Color(1, 1, 1, 0.61960787)
+
+[node name="Nuvem3" type="Sprite2D" parent="Parallax2D/diversos" unique_id=742410965]
+position = Vector2(1945, -6007)
+texture = ExtResource("8_y8wn2")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Parallax2D/diversos/Nuvem3" unique_id=497244939]
+amount = 70
+lifetime = 7.0
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(480, 1)
+gravity = Vector2(0, 280)
+scale_amount_min = 25.0
+scale_amount_max = 35.0
+color = Color(1, 1, 1, 0.61960787)
+
+[node name="Nuvem4" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1651896726]
+position = Vector2(2850, -6138)
+texture = ExtResource("8_y8wn2")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Parallax2D/diversos/Nuvem4" unique_id=1825219699]
+amount = 70
+lifetime = 7.0
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(480, 1)
+gravity = Vector2(0, 280)
+scale_amount_min = 25.0
+scale_amount_max = 35.0
+color = Color(1, 1, 1, 0.61960787)
+
+[node name="Nuvem5" type="Sprite2D" parent="Parallax2D/diversos" unique_id=1500579099]
+position = Vector2(3912, -6020)
+scale = Vector2(1.28125, 1)
+texture = ExtResource("8_y8wn2")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Parallax2D/diversos/Nuvem5" unique_id=2063968778]
+amount = 70
+lifetime = 7.0
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(480, 1)
+gravity = Vector2(0, 280)
+scale_amount_min = 25.0
+scale_amount_max = 35.0
+color = Color(1, 1, 1, 0.61960787)

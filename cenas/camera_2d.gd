@@ -3,7 +3,7 @@ extends Camera2D
 @export var zoom_out_alvo := Vector2(0.5, 0.5)
 @export var velocidade_zoom := 6.0
 var _alvo_atual := zoom_padrao
-
+var _forca_tremor := 0.0
 # Called when the node enters the scene tree for the first time.
 '''func _ready() -> void:
 	#position_smoothing_enabled = true
@@ -19,3 +19,7 @@ func _process(delta: float) -> void:
 		_alvo_atual = zoom_padrao
 	
 	zoom = zoom.lerp(_alvo_atual, delta * velocidade_zoom)
+
+
+func treme(intensidade: float = 15.0) -> void:
+	_forca_tremor = intensidade

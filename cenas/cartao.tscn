@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dmd6jsocaoswb"]
+
+[ext_resource type="FontFile" uid="uid://8ivunwnbbkjg" path="res://assets_sprites/fonts/LastChristmas-Bold_PERSONAL_USE_ONLY.otf" id="1_r2yij"]
+[ext_resource type="FontFile" uid="uid://6hgadjwoad53" path="res://assets_sprites/fonts/Santa Natale PERSONAL USE ONLY!.ttf" id="2_2dsho"]
+[ext_resource type="Texture2D" uid="uid://qxc0jtfs4d" path="res://assets_sprites/ram.png" id="3_2dsho"]
+
+[node name="cartao" type="Control" unique_id=1909812717]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1280.0
+offset_bottom = -720.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FelizNatal" type="Label" parent="." unique_id=2133027647]
+layout_mode = 0
+offset_left = 256.0
+offset_right = 1024.0
+offset_bottom = 154.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_r2yij")
+theme_override_font_sizes/font_size = 128
+text = "Um feliz natal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=281024540]
+layout_mode = 0
+offset_top = 192.0
+offset_right = 1280.0
+offset_bottom = 411.0
+theme_override_fonts/font = ExtResource("2_2dsho")
+theme_override_font_sizes/font_size = 78
+text = "Que nunca te falte RAM!
+Chute tudo que é ruim para longe!"
+horizontal_alignment = 1
+
+[node name="Ram" type="Sprite2D" parent="." unique_id=134537935]
+z_index = -1
+position = Vector2(264, 392)
+texture = ExtResource("3_2dsho")

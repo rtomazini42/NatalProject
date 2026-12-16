@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://d3q7x26gudfkw"]
+
+[ext_resource type="Script" uid="uid://bcjwweww6jujl" path="res://cenas/diretor_menu.gd" id="1_1rpsf"]
+[ext_resource type="Texture2D" uid="uid://csisp8lasiik" path="res://assets_sprites/papai.png" id="1_x6d1e"]
+[ext_resource type="Texture2D" uid="uid://qxc0jtfs4d" path="res://assets_sprites/ram.png" id="2_2i4ku"]
+[ext_resource type="Texture2D" uid="uid://c8t8iugw7dvqk" path="res://assets_sprites/help.png" id="3_0d6rr"]
+[ext_resource type="AudioStream" uid="uid://d08am414kbu03" path="res://assets_sprites/musics/ondrosik-endless-runner-sad-lonely-christmas-version-641996.mp3" id="3_tuhkk"]
+[ext_resource type="Texture2D" uid="uid://bhtcbkbtgoye8" path="res://assets_sprites/title.png" id="4_2i4ku"]
+[ext_resource type="FontFile" uid="uid://g6akr22ol73q" path="res://assets_sprites/fonts/LastChristmas-Regular_PERSONAL_USE_ONLY.otf" id="5_0d6rr"]
+
+[node name="Diretor" type="Node2D" unique_id=1244143633]
+script = ExtResource("1_1rpsf")
+
+[node name="Papai" type="Sprite2D" parent="." unique_id=235853467]
+position = Vector2(1072, 472)
+texture = ExtResource("1_x6d1e")
+
+[node name="Ram" type="Sprite2D" parent="." unique_id=1768162466]
+position = Vector2(225, 204)
+texture = ExtResource("2_2i4ku")
+
+[node name="Help" type="Sprite2D" parent="." unique_id=287223748]
+position = Vector2(170, 566)
+texture = ExtResource("3_0d6rr")
+
+[node name="Title" type="Sprite2D" parent="." unique_id=1537608697]
+position = Vector2(1184, 88)
+scale = Vector2(0.34179688, 0.34179688)
+texture = ExtResource("4_2i4ku")
+
+[node name="Button" type="Button" parent="." unique_id=1640099168]
+offset_left = 448.0
+offset_top = 448.0
+offset_right = 832.0
+offset_bottom = 576.0
+theme_override_fonts/font = ExtResource("5_0d6rr")
+theme_override_font_sizes/font_size = 64
+text = "Play"
+
+[node name="Label" type="Label" parent="." unique_id=1906303381]
+offset_left = 384.0
+offset_top = 661.0
+offset_right = 832.0
+offset_bottom = 710.0
+text = "Um jogo troncho de natal sobre o que importa
+Por Renan Tomazini"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=215048731]
+offset_left = 384.0
+offset_top = 72.0
+offset_right = 896.0
+offset_bottom = 211.0
+theme_override_fonts/font = ExtResource("5_0d6rr")
+theme_override_font_sizes/font_size = 56
+text = "Noel vs Wuse
+Assistente de IA"
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1710117602]
+position = Vector2(1072, 472)
+stream = ExtResource("3_tuhkk")
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

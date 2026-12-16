@@ -11,14 +11,16 @@ config_version=5
 [application]
 
 config/name="Muse_project"
-run/main_scene="res://cenas/teste.tscn"
+run/main_scene="uid://d3q7x26gudfkw"
 config/features=PackedStringArray("4.6", "GL Compatibility")
+boot_splash/bg_color=Color(0.015686275, 0.03529412, 0.09411765, 1)
 config/icon="res://icon.svg"
 
 [display]
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
+window/stretch/mode="viewport"
 
 [input]
 
@@ -42,3 +44,4 @@ forcar={
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.015686275, 0.03529412, 0.09411765, 1)

@@ -5,6 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://cr2xxqxdc3371" path="res://assets_sprites/2.png" id="2_3fcmx"]
 [ext_resource type="Texture2D" uid="uid://dmg2rhwnir8fv" path="res://assets_sprites/3.png" id="3_7jifn"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_3fcmx"]
+friction = 0.9
+bounce = 0.4
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_luo0n"]
 animations = [{
 "frames": [{
@@ -30,8 +34,11 @@ height = 332.0
 size = Vector2(211, 334)
 
 [node name="Muse" type="RigidBody2D" unique_id=1273344269]
+physics_material_override = SubResource("PhysicsMaterial_3fcmx")
 center_of_mass_mode = 1
 continuous_cd = 2
+contact_monitor = true
+max_contacts_reported = 4
 script = ExtResource("1_3fcmx")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=869671022]
